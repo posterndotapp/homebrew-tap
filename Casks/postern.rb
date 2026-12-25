@@ -1,25 +1,25 @@
 cask "postern" do
-  version "0.6.0"
+  version "0.7.0"
 
   on_macos do
     on_intel do
       url "https://github.com/posterndotapp/homebrew-tap/releases/download/v#{version}/postern-#{version}-darwin-x64.tar.gz"
-      sha256 "b3d0bc8933da002de5b64c95cd7f668ad47527b19a6b42d8c0828e3c9c8bcc49"
+      sha256 "70542219650826ecf1a725e51e43afb55ea9d119dd3f258216a5e284b300eb60"
     end
     on_arm do
       url "https://github.com/posterndotapp/homebrew-tap/releases/download/v#{version}/postern-#{version}-darwin-arm64.tar.gz"
-      sha256 "dc0fb153152b5a7efb3af8a1fbaa62ad0fe7713e51ac789b0458a102a1cca627"
+      sha256 "d22124d369deb937a3d1c508f7a2e2fc8e039f1caea3d6f3f3e0d0cd74bb2b27"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/posterndotapp/homebrew-tap/releases/download/v#{version}/postern-#{version}-linux-x64.tar.gz"
-      sha256 "4999f463261be127bf184ddd4292642c6c903f840aa61b3f9772ddc5e7b971ee"
+      sha256 "2e9e4592c1b6503294b96a2e0badf9766d1b02be853110bc9afdbe9add4c7b56"
     end
     on_arm do
       url "https://github.com/posterndotapp/homebrew-tap/releases/download/v#{version}/postern-#{version}-linux-arm64.tar.gz"
-      sha256 "e0b437972de07d7d88b2b88ce8f3c2649d68c81e53de4b99257e6b2d1f85e8d4"
+      sha256 "26c02814ba8d4a6eeba4454fdaaac3cfaac318d9dec85f1eeb61e309d6938d2d"
     end
   end
 
@@ -29,14 +29,6 @@ cask "postern" do
 
   binary "postern"
   binary "git-remote-postern"
-
-  postflight do
-    if OS.mac?
-      system_command "/usr/bin/xattr",
-                     args: ["-dr", "com.apple.quarantine", "#{staged_path}/postern"],
-                     must_succeed: false
-    end
-  end
 
   caveats <<~EOS
     Link this computer with the address the Postern app shows (+, Link an agent):
