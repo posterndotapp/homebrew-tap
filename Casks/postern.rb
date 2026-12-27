@@ -1,25 +1,25 @@
 cask "postern" do
-  version "0.7.1"
+  version "0.8.0"
 
   on_macos do
     on_intel do
       url "https://github.com/posterndotapp/homebrew-tap/releases/download/v#{version}/postern-#{version}-darwin-x64.tar.gz"
-      sha256 "c55b774999125c624812aae6302b47250d214f3398aba143f3c8498087723032"
+      sha256 "a4cbdc7950b1731aca8c57e6c1de40de7699a19316ed60e3826cf802060d51cb"
     end
     on_arm do
       url "https://github.com/posterndotapp/homebrew-tap/releases/download/v#{version}/postern-#{version}-darwin-arm64.tar.gz"
-      sha256 "56129c3d01f4869bb6fe0d6abf09e089972a56bfd8e6bf306f5f15d394582eb6"
+      sha256 "08662726b574744cfc5459868e08212b2776d5cfb8a35f944758882933481442"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/posterndotapp/homebrew-tap/releases/download/v#{version}/postern-#{version}-linux-x64.tar.gz"
-      sha256 "31805453bea9f7dab7e105f9512cba41ec31a67e8242986f408a9b892d17e01f"
+      sha256 "22aa0ef59afd7525b9daa8fc891b7e6fc96c5950b791611b82981c3f9cf0df55"
     end
     on_arm do
       url "https://github.com/posterndotapp/homebrew-tap/releases/download/v#{version}/postern-#{version}-linux-arm64.tar.gz"
-      sha256 "3de0dcb3b2a8a11f6991577ed33e2f1bdf2bc00ae0ee3717f58487769a8f5c2f"
+      sha256 "04031a2af8c230da29dab97aa6d45285382cd9b63ea2fdf5516796824a9f739a"
     end
   end
 
